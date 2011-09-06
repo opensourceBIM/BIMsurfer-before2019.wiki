@@ -1,0 +1,4 @@
+Some ideas:
+
+* BIMviewer
+* BIMbrowser
