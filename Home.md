@@ -4,4 +4,4 @@
 
 # Related software
 
-* [List of Free software](http://www.ifcwiki.org/index.php/Free_Software)
+* [List of free software](http://www.ifcwiki.org/index.php/Free_Software)
