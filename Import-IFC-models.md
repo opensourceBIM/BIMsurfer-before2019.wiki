@@ -8,15 +8,15 @@ There is currently two methods for loading IFC models into BIMsurfer, both using
    Let's say that you have BIMserver running at `http://localhost:8080`.
 2. Open BIMsurfer in your web browser
 3. Open the **File** menu in the top left-hand corner and select **BIMserver Project**
-<br><img src="http://bimsurfer.org/files/2011/11/wiki-menu-file.png" alt="The file menu">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-menu-file.png" alt="The file menu"></center>
 4. In the dialog that comes up:
-<br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-connect.png" alt="Connect to the BIMserver instance">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-connect.png" alt="Connect to the BIMserver instance"></center>
   * Enter the BIMserver url (e.g. `http://localhost:8080`)
   * Enter your username (e.g. `admin@bimserver.org`)
   * Enter your password (e.g. `admin`)
   * Click on **Login**
 5. If you've been succesfully authenticated, a list of available projects will be shown:
-<br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-choose.png" alt="Choose the BIMserver project">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-choose.png" alt="Choose the BIMserver project"></center>
   * Select the project you want to view (e.g. `Vogel-Gesamt`)
   * Click on **Open**
 
@@ -39,27 +39,27 @@ Now the file is saved to your computer. To open the file in BIMsurfer, follow th
 
 1. Open BIMsurfer in your web browser
 2. Open the **File** menu in the top left-hand corner and select **SceneJS File**
-<br><img src="http://bimsurfer.org/files/2011/11/wiki-menu-file.png" alt="The file menu">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-menu-file.png" alt="The file menu"></center>
 3. In the dialog that comes up:
-  <br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file.png" alt="Import File dialog">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file.png" alt="Import File dialog"></center>
   * Click on **Choose File**
   * Select the file you exported previously from BIMserver (e.g. `Vogel-Gesamt.json`)
-  <br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file-choose.png" alt="Choose the file">
+  <center><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file-choose.png" alt="Choose the file"></center>
   * Click on **Open**
 
 
 ## TODO...
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png"></center>
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png"></center>
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-save-json.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-save-json.png"></center>
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-new-project.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-new-project.png"></center>
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-add-project.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-add-project.png"></center>
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png"></center>
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-login.png">
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-login.png"></center>
