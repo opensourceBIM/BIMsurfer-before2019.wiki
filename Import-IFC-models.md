@@ -26,14 +26,22 @@ There is currently two methods for loading IFC models into BIMsurfer, both using
    Let's say that you have BIMserver running at `http://localhost:8080`;
 2. Point your web browser to the BIMserver application (e.g. `http://localhost:8080`)
 3. Login to the BIMserver
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-login.png"></center>
 4. Create a new project (E.g. `Vogel-Gesamt`)
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png" alt="The main BIMserver screen"></center>
+  * Click on **Add Project**
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-add-project.png" alt="Add a new project"></center>
+  * Click on **Save** to see your new project
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-new-project.png"></center>
 5. Upload an IFC file to the project (E.g. `Vogel_Gesamt.ifc`)
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png" alt="Upload an IFC file"></center>
 6. Once the IFC file is completely uploaded, *Refresh the page*...
 7. To download the model to your computer:
   * Select **SceneJS** from the dropdown box
   * Click on **Download**
   * Once the raw file is displayed in your web browser, right click and select **Save As...** (or the equivalent command in your web browser)
   * Select a location on your computer to place the file, and give it a name ending in the `.json` extension.
+<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-save-json.png" alt="Save the SceneJS JSON file"></center>
 
 Now the file is saved to your computer. To open the file in BIMsurfer, follow these steps:
 
@@ -46,20 +54,3 @@ Now the file is saved to your computer. To open the file in BIMsurfer, follow th
   * Select the file you exported previously from BIMserver (e.g. `Vogel-Gesamt.json`)
   <center><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file-choose.png" alt="Choose the file"></center>
   * Click on **Open**
-
-
-## TODO...
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png"></center>
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png"></center>
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-save-json.png"></center>
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-new-project.png"></center>
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-add-project.png"></center>
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png"></center>
-
-<center><img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-login.png"></center>
