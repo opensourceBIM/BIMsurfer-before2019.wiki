@@ -1,7 +1,8 @@
-# Brainstorming
+# BIMsurfer
+## Instructions
 
-* [[Brainstorming: Application name]]
+* [[Import IFC models]]
 
-# Related software
+## Related software
 
 * [List of free software](http://www.ifcwiki.org/index.php/Free_Software)
