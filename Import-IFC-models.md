@@ -2,7 +2,7 @@
 
 There is currently two methods for loading IFC models into BIMsurfer, both using the opensource BIMserver project.
 
-### Connecting directly to a BIMserver
+## Connecting directly to a BIMserver
 
 1. First, you must have an instance of a BIMserver running somewhere.
    Let's say that you have BIMserver running at `http://localhost:8080`.
@@ -18,7 +18,7 @@ There is currently two methods for loading IFC models into BIMsurfer, both using
   1. Select the project you want to view (e.g. `Vogel-Gesamt`)
   2. Click on **Open**
 
-### Exporting and loading a SceneJS file
+## Exporting and loading a SceneJS file
 
 1. First, you must have an instance of a BIMserver running somewhere.
    Let's say that you have BIMserver running at `http://localhost:8080`;
@@ -39,12 +39,14 @@ Now the file is saved to your computer. To open the file in BIMsurfer, follow th
 2. Open the **File** menu in the top left-hand corner and select **SceneJS File**
 <br><img src="http://bimsurfer.org/files/2011/11/wiki-menu-file.png" alt="The file menu">
 3. In the dialog that comes up:
-  1. Click on **Choose File**
-  2. Select the file you exported previously from BIMserver (e.g. `Vogel-Gesamt.json`)
-  3. Click on **Open**
+  <br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file.png" alt="Import File dialog">
+  * Click on **Choose File**
+  * Select the file you exported previously from BIMserver (e.g. `Vogel-Gesamt.json`)
+  <br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file-choose.png" alt="Choose the file">
+  * Click on **Open**
 
 
-### TODO...
+## TODO...
 
 <img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-choose.png">
 
@@ -62,8 +64,5 @@ Now the file is saved to your computer. To open the file in BIMsurfer, follow th
 
 <img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-login.png">
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file-choose.png">
-
-<img src="http://bimsurfer.org/files/2011/11/wiki-dialog-import-file.png">
 
 <img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-connect.png">
