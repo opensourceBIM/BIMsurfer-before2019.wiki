@@ -1,6 +1,6 @@
 <img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-choose.png">
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png"
+<img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png">
 
 <img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png">
 
