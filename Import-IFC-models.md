@@ -10,13 +10,15 @@ There is currently two methods for loading IFC models into BIMsurfer, both using
 3. Open the **File** menu in the top left-hand corner and select **BIMserver Project**
 <br><img src="http://bimsurfer.org/files/2011/11/wiki-menu-file.png" alt="The file menu">
 4. In the dialog that comes up:
-  1. Enter the BIMserver url (e.g. `http://localhost:8080`)
-  2. Enter your username (e.g. `admin@bimserver.org`)
-  3. Enter your password (e.g. `admin`)
-  4. Click on **Login**
-5. If you've been succesfully authenticated, a list of available projects will be shown.
-  1. Select the project you want to view (e.g. `Vogel-Gesamt`)
-  2. Click on **Open**
+<br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-connect.png" alt="Connect to the BIMserver instance">
+  * Enter the BIMserver url (e.g. `http://localhost:8080`)
+  * Enter your username (e.g. `admin@bimserver.org`)
+  * Enter your password (e.g. `admin`)
+  * Click on **Login**
+5. If you've been succesfully authenticated, a list of available projects will be shown:
+<br><img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-choose.png" alt="Choose the BIMserver project">
+  * Select the project you want to view (e.g. `Vogel-Gesamt`)
+  * Click on **Open**
 
 ## Exporting and loading a SceneJS file
 
@@ -28,10 +30,10 @@ There is currently two methods for loading IFC models into BIMsurfer, both using
 5. Upload an IFC file to the project (E.g. `Vogel_Gesamt.ifc`)
 6. Once the IFC file is completely uploaded, *Refresh the page*...
 7. To download the model to your computer:
-  1. Select **SceneJS** from the dropdown box
-  2. Click on **Download**
-  3. Once the raw file is displayed in your web browser, right click and select **Save As...** (or the equivalent command in your web browser)
-  4. Select a location on your computer to place the file, and give it a name ending in the `.json` extension.
+  * Select **SceneJS** from the dropdown box
+  * Click on **Download**
+  * Once the raw file is displayed in your web browser, right click and select **Save As...** (or the equivalent command in your web browser)
+  * Select a location on your computer to place the file, and give it a name ending in the `.json` extension.
 
 Now the file is saved to your computer. To open the file in BIMsurfer, follow these steps:
 
@@ -48,8 +50,6 @@ Now the file is saved to your computer. To open the file in BIMsurfer, follow th
 
 ## TODO...
 
-<img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-choose.png">
-
 <img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-upload-ifc.png">
 
 <img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png">
@@ -63,6 +63,3 @@ Now the file is saved to your computer. To open the file in BIMsurfer, follow th
 <img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-screen-main.png">
 
 <img src="http://bimsurfer.org/files/2011/11/wiki-bimserver-login.png">
-
-
-<img src="http://bimsurfer.org/files/2011/11/wiki-dialog-bimserver-connect.png">
