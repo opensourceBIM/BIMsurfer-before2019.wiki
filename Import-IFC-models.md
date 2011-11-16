@@ -2,6 +2,12 @@
 
 There is currently two methods for loading IFC models into BIMsurfer, both using the opensource BIMserver project.
 
+## Running BIMsurfer locally on your computer
+
+Modern web browsers have security measures built in to prevent applications from accessing your computer. 
+For this reason, if you wish to run BIMsurfer locally on your computer you should follow these instructions: 
+https://github.com/bimserver/BIMsurfer/wiki/How-to-run-BIMsurfer-on-your-local-computer
+
 ## Connecting directly to a BIMserver
 
 1. First, you must have an instance of a BIMserver running somewhere.
