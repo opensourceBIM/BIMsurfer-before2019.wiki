@@ -34,12 +34,6 @@ Please note that this approach is **not** recommended for general usage because 
 
    TODO
 
-* *Note: to speed things up it might also be useful to create shortcuts like these on ubuntu:*
-
-* For chrome:
-
-`/opt/google/chrome/google-chrome %U --enable-webgl --allow-file-access-from-files --disable-web-security`
-
-* For chromium:
-
-`/usr/bin/chromium-browser %U --enable-webgl --allow-file-access-from-files --disable-web-security`
+* *Note: to speed things up it might also be useful to create shortcuts like these on Ubuntu:*
+  * For chrome: `/opt/google/chrome/google-chrome %U --enable-webgl --allow-file-access-from-files --disable-web-security`
+  * For chromium: `/usr/bin/chromium-browser %U --enable-webgl --allow-file-access-from-files --disable-web-security`
