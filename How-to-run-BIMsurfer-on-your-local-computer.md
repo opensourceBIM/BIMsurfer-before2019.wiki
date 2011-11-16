@@ -38,8 +38,8 @@ Please note that this approach is **not** recommended for general usage because 
 
 * For chrome:
 
-    /opt/google/chrome/google-chrome %U --enable-webgl --allow-file-access-from-files --disable-web-security
+`/opt/google/chrome/google-chrome %U --enable-webgl --allow-file-access-from-files --disable-web-security`
 
 * For chromium:
 
-    /usr/bin/chromium-browser %U --enable-webgl --allow-file-access-from-files --disable-web-security
+`/usr/bin/chromium-browser %U --enable-webgl --allow-file-access-from-files --disable-web-security`
